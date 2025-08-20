@@ -39,5 +39,20 @@ function App() {
     </div>
   )
 }
+function Layout({ children }) {
+  return (
+    <div>
+      <header className="p-4 flex justify-between">
+        <h1 className="text-xl font-bold text-[#DCFC04]">Oak Hill News</h1>
+        <nav className="space-x-4">
+          <Link to="/news">News</Link>
+          <Link to="/culture">Culture</Link>
+          <Link to="/sports">Sports</Link>
+        </nav>
+      </header>
+      <main>{children}</main>
+    </div>
+  );
+}
 
 export default App
